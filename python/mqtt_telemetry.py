@@ -6,7 +6,7 @@ import paho.mqtt.client as mqtt
 BROKER = "test.mosquitto.org"
 TOPIC = "maritime/distress"
 
-client = mqtt.Client("MaritimeTelemetry")
+client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION1, "MaritimeTelemetry")
 client.connect(BROKER)
 
 def generate_data():

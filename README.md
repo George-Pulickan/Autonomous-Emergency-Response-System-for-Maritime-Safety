@@ -76,35 +76,32 @@ cd AutonomousMaritimeDistressSystem
 ```
 ### 2. Install Python Dependencies
 
+```bash
 pip install flask paho-mqtt twilio
+```
 
 ### 3. Compile C++ Code
-bash make
+```bash
+make
+```
 ### 4. Run Entire System
-bash python3 python/system_coordinator.py
-
+```bash
+python3 python/system_coordinator.py
+```
 This starts:
 - Water sensor simulator
-
 - MQTT publisher
-
 - SQLite logger
-
 - Flask REST API
-
 - Manual GUI interface
 
-
-### 5.📡 MQTT Telemetry
-Broker: test.mosquitto.org
-
-Topic: maritime/distress
-
+### 5. 📡 MQTT Telemetry
+Broker: `test.mosquitto.org`
+Topic: `maritime/distress`
 Format: JSON telemetry every 5s
 
-
-### 6.📬 Email & SMS Alerts
-Configure your credentials in email_alerts.py and sms_alerts.py
+### 6. 📬 Email & SMS Alerts
+Configure your credentials in `email_alerts.py` and `sms_alerts.py`
 
 Run them manually or integrate into system_coordinator.py
 
